@@ -1,5 +1,12 @@
 # Changelog
 
+# [0.15.0](https://github.com/thatjoaoguy/gather-and-join/compare/v0.14.1...v0.15.0) (2026-11-28)
+
+
+### Features
+
+* a buffering viewer no longer rewinds the room, and their tile says Buffering, then Ready ([#91](https://github.com/thatjoaoguy/gather-and-join/issues/91)) ([318b51b](https://github.com/thatjoaoguy/gather-and-join/commit/318b51be59317ae5dbdfd4aaab4c4b35baa19d9a))
+
 ## [0.14.1](https://github.com/thatjoaoguy/gather-and-join/compare/v0.14.0...v0.14.1) (2026-11-27)
 
 
