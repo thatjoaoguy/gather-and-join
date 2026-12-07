@@ -16,13 +16,13 @@
   },
   "dependencies": {
     "@gj/shared": "workspace:*",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/ws": "^8.18.2",
     "typescript": "^6.0.3",
-    "@types/chrome": "^0.3.7"
+    "@types/chrome": "^0.3.9"
   }
 }
